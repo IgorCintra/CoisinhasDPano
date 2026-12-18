@@ -7,8 +7,9 @@
         <meta name="claude:search" content="Landing page de uma marca artesanal de costura criativa que vende necessaires feitas à mão. Mostra modelos de necessaire em carrossel, opções de personalização com escolha de cor animada, como fazer a encomenda e contato. Visual preto com rosé, letras cursivas, linhas tracejadas de costura, menu de celular e animações ao rolar, como um site de ateliê ou loja artesanal.">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Josefin+Sans:wght@300;400;600&display=swap">
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css?v=20261218">
     </head>
+
     <body>
         <nav id="nav">
             <div class="wrap">
@@ -16,6 +17,7 @@
                     <img src="img/logo.png" alt="logo">
                     <span>Coisinhas d'Pano</span>
                 </a>
+
                 <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-hidden="true" tabindex="-1">
                 <label class="burger" id="burger" for="menu-toggle" role="button" tabindex="0"
                        aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
@@ -23,6 +25,7 @@
                     <span></span>
                     <span></span>
                 </label>
+
                 <ul id="menu">
                     <li>
                         <a href="#modelos">
@@ -49,9 +52,11 @@
                         </a>
                     </li>
                 </ul>
+
                 <label class="menu-backdrop" for="menu-toggle" aria-hidden="true"></label>
             </div>
         </nav>
+
         <header class="hero" id="inicio">
             <div class="wrap">
                 <div>
@@ -74,6 +79,7 @@
                         <div><b>Sob encomenda</b>ideal para presentes</div>
                     </div>
                 </div>
+
                 <div class="art" id="art">
                     <img class="logo" id="logo" src="img/logo.png" alt="Logo Coisinhas d'Pano — Costura Criativa, por Simone Souza">
                     <svg class="tag" viewBox="0 0 200 150" aria-hidden="true">
@@ -87,17 +93,20 @@
                 </div>
             </div>
         </header>
+
         <svg class="stitch" id="stitch" viewBox="0 0 1000 6" preserveAspectRatio="none" aria-hidden="true">
             <line x1="0" y1="3" x2="1000" y2="3"/>
         </svg>
+
         <section id="modelos">
             <div class="wrap">
                 <div class="head reveal">
                     <h2>Nossos <span class="script">modelos</span></h2>
-                    <p>Cada modelo pode ser feito no tecido e no tamanho que você preferir. Valores sob consulta.</p>
+                    <p>Toque num modelo para montar o seu do jeitinho que quiser e ver como pode ficar. Valores sob consulta.</p>
                 </div>
+
                 <div class="grid" id="cards">
-                    <article class="card reveal">
+                    <article class="card reveal" data-product="box">
                         <div class="pic">
                             <svg viewBox="0 0 200 150" aria-hidden="true">
                                 <path d="M28 46 H172 V128 Q172 136 164 136 H36 Q28 136 28 128 Z" fill="#e2a9b4"/>
@@ -109,9 +118,11 @@
                         <h3>Box</h3>
                         <p>Formato quadradinho que fica em pé e cabe muita coisa. Ótima para maquiagem e skincare.</p>
                         <small>Tamanhos P, M e G</small>
+                        <!-- Botão que abre o ateliê de personalização deste modelo -->
+                        <button class="card-cta" type="button" data-product="box" aria-label="Personalizar Box">Personalizar</button>
                     </article>
 
-                    <article class="card reveal" style="--d: .12s">
+                    <article class="card reveal" data-product="envelope" style="--d: .12s">
                         <div class="pic">
                             <svg viewBox="0 0 200 150" aria-hidden="true">
                                 <path d="M24 42 H176 V130 H24 Z" fill="#c98593"/>
@@ -121,8 +132,11 @@
                         <h3>Envelope</h3>
                         <p>Plana e elegante, com aba e botão. Perfeita para documentos, carregadores e absorventes.</p>
                         <small>Fechamento com botão</small>
+                        <!-- Botão que abre o ateliê de personalização deste modelo -->
+                        <button class="card-cta" type="button" data-product="envelope" aria-label="Personalizar Envelope">Personalizar</button>
                     </article>
-                    <article class="card reveal" style="--d: .24s">
+
+                    <article class="card reveal" data-product="kit" style="--d: .24s">
                         <div class="pic">
                             <svg viewBox="0 0 200 150" aria-hidden="true">
                                 <rect x="16" y="40" width="110" height="90" rx="10" fill="#e2a9b4"/>
@@ -132,11 +146,13 @@
                             </svg>
                         </div>
                         <h3>Kit viagem</h3>
-                        <p>Conjunto com tamanhos que se encaixam, para separar higiene, maquiagem e acessórios.</p>
+                        <p>Conjunto de 2 ou 3 necessaires de tamanhos diferentes, uma dentro da outra, para separar higiene, maquiagem e acessórios.</p>
                         <small>Kit com 2 ou 3 peças</small>
+                        <!-- Botão que abre o ateliê de personalização deste modelo -->
+                        <button class="card-cta" type="button" data-product="kit" aria-label="Personalizar Kit viagem">Personalizar</button>
                     </article>
 
-                    <article class="card reveal" style="--d: .36s">
+                    <article class="card reveal" data-product="trecos" style="--d: .36s">
                         <div class="pic">
                             <svg viewBox="0 0 200 150" aria-hidden="true">
                                 <path d="M20 56 Q100 40 180 56 L170 116 Q100 132 30 116 Z" fill="#e2a9b4"/>
@@ -148,11 +164,15 @@
                         <h3>Porta-trecos</h3>
                         <p>Pequena, para lápis, pincéis, linhas e agulhas. Vai em qualquer bolsa.</p>
                         <small>Lembrancinha perfeita</small>
+                        <!-- Botão que abre o ateliê de personalização deste modelo -->
+                        <button class="card-cta" type="button" data-product="trecos" aria-label="Personalizar Porta-trecos">Personalizar</button>
                     </article>
                 </div>
+
                 <div class="dots" id="dots" aria-hidden="true"></div>
             </div>
         </section>
+
         <section class="light" id="personalize">
             <div class="wrap split">
                 <div class="reveal">
@@ -168,6 +188,7 @@
                         <div class="opt"><b>Tamanho</b><span>do bolsinho ao kit de viagem</span></div>
                     </div>
                 </div>
+
                 <div class="palette reveal" style="--d: .15s">
                     <p>Toque numa cor para ver a necessaire nela:</p>
                     <div class="swatches" id="sw" role="radiogroup" aria-label="Cores de tecido">
@@ -205,9 +226,12 @@
                         </svg>
                         <span class="color-name" id="colorName" aria-live="polite"></span>
                     </div>
+                    <!-- Atalho para o ateliê completo -->
+                    <button class="studio-link" type="button" data-product="box">Monte a sua completa: tecido, estampa, bordado e mais</button>
                 </div>
             </div>
         </section>
+
         <section id="encomenda">
             <div class="wrap">
                 <div class="head reveal">
@@ -234,6 +258,7 @@
                 </div>
             </div>
         </section>
+
         <section class="contact" id="contato">
             <div class="wrap box">
                 <div class="reveal">
@@ -250,6 +275,7 @@
                 </ul>
             </div>
         </section>
+
         <footer id="footer">
             <div class="wrap foot">
                 <div class="foot-brand">
@@ -265,6 +291,7 @@
                         <span>Personalizável</span>
                     </div>
                 </div>
+
                 <div>
                     <h4>Navegue</h4>
                     <ul>
@@ -275,6 +302,7 @@
                         <li><a href="#contato"><svg class="fh" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M12 21 C-6 9 5-3 12 5 C19-3 30 9 12 21Z" fill="currentColor"/></svg>Contato</a></li>
                     </ul>
                 </div>
+
                 <div>
                     <h4>Modelos</h4>
                     <ul>
@@ -284,6 +312,7 @@
                         <li><a href="#modelos" data-card="3"><svg class="fh" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M12 21 C-6 9 5-3 12 5 C19-3 30 9 12 21Z" fill="currentColor"/></svg>Porta-trecos</a></li>
                     </ul>
                 </div>
+
                 <div class="foot-contact">
                     <h4>Fale comigo</h4>
                     <ul>
@@ -311,11 +340,103 @@
                     </ul>
                 </div>
             </div>
+
             <div class="wrap foot-bottom">
                 <p>© 2026 Coisinhas d'Pano · Feito à mão com carinho por Simone Souza</p>
             </div>
         </footer>
 
-        <script src="script.js"></script>
+        <!-- =========================================================
+             ATELIÊ DE PERSONALIZAÇÃO
+             Tela que abre por cima do site ao tocar num modelo.
+             As opções são criadas pelo script.js (parte "Ateliê"),
+             a partir da lista de produtos e opções que fica lá.
+             ========================================================= -->
+        <div class="studio" id="studio" role="dialog" aria-modal="true" aria-labelledby="studioTitle" hidden>
+
+            <!-- Barra do topo: voltar, título e recomeçar -->
+            <div class="studio-bar">
+                <button class="studio-back" id="studioClose" type="button" aria-label="Fechar e voltar ao site">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Voltar</span>
+                </button>
+                <h2 id="studioTitle">Personalize sua <span class="script">Box</span></h2>
+                <button class="studio-reset" id="studioReset" type="button">Recomeçar</button>
+            </div>
+
+            <div class="studio-body" id="studioBody">
+
+                <!-- Palco: o desenho ilustrativo que muda a cada escolha -->
+                <div class="stage">
+                    <div class="stage-card">
+                        <span class="stage-badge">Imagem meramente ilustrativa</span>
+                        <svg class="stage-svg" id="stageSvg" viewBox="0 0 320 240" role="img" aria-label="Prévia ilustrativa da necessaire com as opções escolhidas">
+                            <!-- Estampas do tecido: as cores são trocadas pelo script -->
+                            <defs>
+                                <pattern id="pt-liso" width="10" height="10" patternUnits="userSpaceOnUse">
+                                    <rect class="pbg" width="10" height="10"/>
+                                </pattern>
+                                <pattern id="pt-poa" width="18" height="18" patternUnits="userSpaceOnUse">
+                                    <rect class="pbg" width="18" height="18"/>
+                                    <circle class="pfg" cx="4.5" cy="4.5" r="2.4"/>
+                                    <circle class="pfg" cx="13.5" cy="13.5" r="2.4"/>
+                                </pattern>
+                                <pattern id="pt-xadrez" width="20" height="20" patternUnits="userSpaceOnUse">
+                                    <rect class="pbg" width="20" height="20"/>
+                                    <rect class="pfg" width="10" height="20" opacity=".45"/>
+                                    <rect class="pfg" width="20" height="10" opacity=".45"/>
+                                </pattern>
+                                <pattern id="pt-listras" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                                    <rect class="pbg" width="14" height="14"/>
+                                    <rect class="pfg" width="5" height="14" opacity=".8"/>
+                                </pattern>
+                                <pattern id="pt-flores" width="28" height="28" patternUnits="userSpaceOnUse">
+                                    <rect class="pbg" width="28" height="28"/>
+                                    <g class="pfg">
+                                        <circle cx="7" cy="4.5" r="2.2"/>
+                                        <circle cx="9.5" cy="7" r="2.2"/>
+                                        <circle cx="7" cy="9.5" r="2.2"/>
+                                        <circle cx="4.5" cy="7" r="2.2"/>
+                                        <circle cx="21" cy="18.5" r="2.2"/>
+                                        <circle cx="23.5" cy="21" r="2.2"/>
+                                        <circle cx="21" cy="23.5" r="2.2"/>
+                                        <circle cx="18.5" cy="21" r="2.2"/>
+                                    </g>
+                                    <circle class="pmid" cx="7" cy="7" r="1.6"/>
+                                    <circle class="pmid" cx="21" cy="21" r="1.6"/>
+                                </pattern>
+                            </defs>
+                            <!-- O desenho do modelo escolhido entra aqui -->
+                            <g id="stageArt"></g>
+                        </svg>
+                        <p class="stage-note">
+                            Prévia simplificada, só para ajudar a imaginar. Cores, estampas, proporções e bordado
+                            da peça real podem variar: tudo é confirmado com a Simone antes de costurar.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Opções: os grupos de escolha são montados pelo script -->
+                <form class="studio-options" id="studioForm" novalidate>
+                    <div id="studioFields"></div>
+
+                    <!-- Resumo do pedido, atualizado a cada escolha -->
+                    <section class="studio-summary" aria-labelledby="summaryTitle">
+                        <h3 id="summaryTitle">Resumo da sua Box</h3>
+                        <ul id="summaryList"></ul>
+                        <div class="summary-actions">
+                            <a class="btn" id="whatsOrder" href="https://wa.me/" target="_blank" rel="noopener">Enviar pedido pelo WhatsApp</a>
+                        </div>
+                        <p class="summary-hint" id="copyFeedback" role="status" aria-live="polite"></p>
+                        <p class="summary-note">
+                            Envie o resumo para a Simone pelo WhatsApp ou Instagram. Ela confirma os detalhes,
+                            o valor e o prazo antes de começar.
+                        </p>
+                    </section>
+                </form>
+            </div>
+        </div>
+
+        <script src="script.js?v=20261218"></script>
     </body>
 </html>
